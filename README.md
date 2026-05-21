@@ -1,4 +1,4 @@
-# project
+# miniature project
 a python project
 Student Grade Assessment System
 A simple Object-Oriented Python application for managing student grades, calculating averages, determining pass/fail status, and saving records to CSV files. This project was developed as part of the Computer Programming 2 course, demonstrating core OOP concepts and SOLID design principles.
